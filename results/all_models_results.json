@@ -1,0 +1,56 @@
+[
+  {
+    "model": "gpt2",
+    "dataset": "iris",
+    "samples": 150,
+    "accuracy": 0.3333333333333333
+  },
+  {
+    "model": "gpt2",
+    "dataset": "adult",
+    "samples": 300,
+    "accuracy": 0.28
+  },
+  {
+    "model": "gpt2",
+    "dataset": "squad_mcq",
+    "samples": 80,
+    "accuracy": 0.175
+  },
+  {
+    "model": "mistral7b_instruct_4bit",
+    "dataset": "iris",
+    "samples": 150,
+    "accuracy": 0.5866666666666667
+  },
+  {
+    "model": "mistral7b_instruct_4bit",
+    "dataset": "adult",
+    "samples": 300,
+    "accuracy": 0.78
+  },
+  {
+    "model": "mistral7b_instruct_4bit",
+    "dataset": "squad_mcq",
+    "samples": 80,
+    "accuracy": 0.975
+  },
+  {
+    "model": "falcon7b_instruct_4bit",
+    "dataset": "iris",
+    "samples": 150,
+    "accuracy": 0.3333333333333333
+  },
+  {
+    "model": "falcon7b_instruct_4bit",
+    "dataset": "adult",
+    "samples": 300,
+    "accuracy": 0.25
+  },
+  {
+    "model": "falcon7b_instruct_4bit",
+    "dataset": "squad_mcq",
+    "samples": 80,
+    "accuracy": 0.2375
+  }
+]

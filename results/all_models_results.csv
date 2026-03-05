@@ -1,0 +1,10 @@
+model,dataset,samples,accuracy
+gpt2,iris,150,0.3333333333333333
+gpt2,adult,300,0.28
+gpt2,squad_mcq,80,0.175
+mistral7b_instruct_4bit,iris,150,0.5866666666666667
+mistral7b_instruct_4bit,adult,300,0.78
+mistral7b_instruct_4bit,squad_mcq,80,0.975
+falcon7b_instruct_4bit,iris,150,0.3333333333333333
+falcon7b_instruct_4bit,adult,300,0.25
+falcon7b_instruct_4bit,squad_mcq,80,0.2375
